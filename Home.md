@@ -4,13 +4,13 @@ Bahasa Pemrograman Interpreted Menggunakan Sintak Bahasa Indonesia.
 
 Berikut ini adalah hal-hal yang berkaitan dengan sintak bahasa IndoScript:
 
-- [Tipe Data](Referensi-Bahasa/Tipe-Data.md)
-- [Kata Kunci](Referensi-Bahasa/Kata-Kunci.md)
-- [Variabel](Referensi-Bahasa/Variabel.md)
-- [Operator Aritmatika](Referensi-Bahasa/Operator-Aritmatika.md)
-- [Operator Pembanding](Referensi-Bahasa/Operator-Pembanding.md)
-- [Fungsi](Referensi-Bahasa/Fungsi.md)
-- [Percabangan Kondisi](Referensi-Bahasa/Percabangan-Kondisi.md)
+- [Tipe Data](Tipe-Data)
+- [Kata Kunci](Kata-Kunci)
+- [Variabel](Variabel)
+- [Operator Aritmatika](Operator-Aritmatika)
+- [Operator Pembanding](Operator-Pembanding)
+- [Fungsi](Fungsi)
+- [Percabangan Kondisi](Percabangan-Kondisi)
 
 ## Fungsi-Fungsi Bawaan
 
